@@ -1,0 +1,10 @@
+streamlit
+torch
+transformers
+sentencepiece
+protobuf
+safetensors
+pypdf
+python-docx
+reportlab
+ddgs
